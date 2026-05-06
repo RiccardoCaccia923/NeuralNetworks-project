@@ -40,40 +40,40 @@ for k = 1 : N_steps
 end
 
 %% plot
-figure;
-subplot(3,1,1);
-plot(U_data, 'LineWidth', 1.5);
-title('Input u Force ');
-ylabel('N');
+figure
+subplot(3,1,1)
+plot(U_data, 'LineWidth', 1.5)
+title('Input u Force ')
+ylabel('N')
 
-subplot(3,1,2);
-plot(X_data(1,:), 'LineWidth', 1.5, 'Color', 'r');
-title('\bf{State $x_1$: Cart Position}','Interpreter','latex');
-ylabel('m');
+subplot(3,1,2)
+plot(X_data(1,:), 'LineWidth', 1.5, 'Color', 'r')
+title('\bf{State $x_1$: Cart Position}','Interpreter','latex')
+ylabel('m')
 
-subplot(3,1,3);
-plot(X_data(2,:), 'LineWidth', 1.5, 'Color', 'g');
-title('\bf{State $x_2$: Cart Velocity}','Interpreter','latex');
-ylabel('m/s');
-xlabel('sampling steps (k)');
+subplot(3,1,3)
+plot(X_data(2,:), 'LineWidth', 1.5, 'Color', 'g')
+title('\bf{State $x_2$: Cart Velocity}','Interpreter','latex')
+ylabel('m/s')
+xlabel('sampling steps (k)')
 
 
-figure;
-subplot(3,1,1);
-plot(U_data, 'LineWidth', 1.5);
-title('\bf{Input u: Force}');
-ylabel('Nm');
+figure
+subplot(3,1,1)
+plot(U_data, 'LineWidth', 1.5)
+title('\bf{Input u: Force}')
+ylabel('Nm')
 
-subplot(3,1,2);
-plot(X_data(3,:), 'LineWidth', 1.5, 'Color', 'r');
-title('\bf{State $x_3$: Angle $\theta$}','Interpreter','latex');
-ylabel('rad');
+subplot(3,1,2)
+plot(X_data(3,:), 'LineWidth', 1.5, 'Color', 'r')
+title('\bf{State $x_3$: Angle $\theta$}','Interpreter','latex')
+ylabel('rad')
 
-subplot(3,1,3);
-plot(X_data(4,:), 'LineWidth', 1.5, 'Color', 'g');
-title('\bf{State $x_4$: Ang Vel $\omega$}','Interpreter','latex');
-ylabel('rad/s');
-xlabel('sampling steps (k)');
+subplot(3,1,3)
+plot(X_data(4,:), 'LineWidth', 1.5, 'Color', 'g')
+title('\bf{State $x_4$: Ang Vel $\omega$}','Interpreter','latex')
+ylabel('rad/s')
+xlabel('sampling steps (k)')
 
 
 %% 5. Cart-Pole graphic animation
