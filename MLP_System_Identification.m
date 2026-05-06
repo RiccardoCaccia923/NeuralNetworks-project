@@ -1,4 +1,4 @@
-%%%% INVERSE PENDULUM %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 close all
 clear
 clc
